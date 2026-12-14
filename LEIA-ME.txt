@@ -1,0 +1,60 @@
+AUTÊNTICO 3D — versão visual modernizada
+
+Abra index.html no navegador para visualizar.
+
+Já incluído:
+- Layout responsivo com visual escuro, azul e ciano.
+- Vitrine inicial com três modelos ilustrativos.
+- Preços indicados como “Sob consulta” para não inventar valores.
+- Botões de WhatsApp no cabeçalho, vitrine, orçamento e botão flutuante.
+- Formulário de orçamento que prepara a mensagem para o WhatsApp.
+- Chave PIX existente preservada.
+
+Dados preservados do site original:
+- WhatsApp: (98) 97022-8824
+- PIX: eduardolimaah268@gmail.com (Banco do Brasil)
+- Materiais: PLA, PETG e ABS.
+
+PENDENTE PARA PERSONALIZAR:
+1. Logo oficial recebida e aplicada no cabeçalho.
+2. Enviar fotos, nomes e preços dos produtos reais para substituir os três exemplos.
+3. Confirmar se o número e a chave PIX continuam corretos.
+
+Observações:
+- O arquivo STL não é transmitido automaticamente; o cliente poderá anexá-lo manualmente no WhatsApp.
+- PIX continua manual; não há checkout integrado.
+
+
+PRODUTO ADICIONADO À VITRINE:
+- Mini Jesus – Sentado no Monitor ou Prateleira
+- Preço informado: R$ 20,00
+- Foto enviada pelo cliente incluída no pacote.
+- Link de referência MakerWorld incluído.
+
+- Placa Wi-Fi ou PIX — R$ 45,00. Foto enviada pelo cliente incluída no pacote.
+
+- Kit Copo Monster — R$ 65,00. Foto enviada pelo cliente incluída no pacote.
+
+- Silenciador de cinto de segurança (par) — R$ 15,00. Foto enviada pelo cliente incluída no pacote. Observação: não usar para substituir ou dispensar o cinto de segurança durante a condução.
+
+- Placa Spotify Personalizada — R$ 50,00. Foto enviada pelo cliente incluída no pacote.
+
+- Placa ABC — R$ 55,00. Foto enviada pelo cliente incluída no pacote.
+
+- Funko Pop Personalizado — R$ 130,00. Foto enviada pelo cliente incluída no pacote.
+
+- Suporte para Celular — R$ 29,99. Foto enviada pelo cliente incluída no pacote.
+
+- Chaveiro Abridor de Lata — R$ 6,90 por unidade. Foto enviada pelo cliente incluída no pacote.
+
+- Suporte para Relógios — R$ 55,00. Foto enviada pelo cliente incluída no pacote.
+
+- Suporte de Óculos de Sol para Quebra-sol do Carro — R$ 15,00. Foto enviada pelo cliente incluída no pacote. Link do modelo de referência MakerWorld incluído.
+
+- Placa Silhouette Personalizada — R$ 45,00. Foto enviada pelo cliente incluída no pacote. Link de referência MakerWorld incluído.
+
+- Chaveiro QuickDraw – Mini Pistola & Coldre — R$ 29,99. Foto enviada pelo cliente incluída no pacote.
+
+- Logo do cabeçalho atualizada com a nova imagem AUTÊNTICO enviada pelo cliente.
+
+- Mascotes AUTÊNTICO inseridos na área principal (banner inicial), ao lado do texto de apresentação; no celular aparecem abaixo do texto.
